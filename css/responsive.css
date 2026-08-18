@@ -1,0 +1,364 @@
+@charset "utf-8";
+@media screen and (max-width: 767px){
+    .story_frame{
+        width: min(
+            100vw,
+            calc(100svh * 812 / 1758)
+        );
+        aspect-ratio: 812 / 1758;
+    }
+    .desktop_only{
+    display: none;
+    }
+    .mobile_only{
+        display: inline;
+    }
+    .scene_intro{
+        --spot-x: 37%;
+        --spot-y:78%;
+        --spot-radius: 18cqw;
+    }
+    .intro_artwork{
+        background-size: auto 100%;
+        background-position: center;
+    }
+    .intro_title{
+        top: 13%;
+        left: 50%;
+        width: 90%;
+        font-size: 17cqw;
+        line-height: 0.9;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .intro_text{
+        top: 46%;
+        left: 50%;
+        width: 86%;
+        font-size: 7cqw;
+        line-height: 1.55;
+        letter-spacing: -0.055em;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .intro_text_first{
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+    .intro_text_second{
+        opacity: 0;
+        transform: translateX(-50%) translateY(4cqw);
+    }
+    .intro_guide{
+        bottom: 6%;
+        left: 50%;
+        width: 90%;
+        font-size: 2.7cqw;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .intro_guide_first{
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+    .intro_guide_second{
+        opacity: 0;
+        transform: translateX(-50%) translateY(2cqw);
+    }
+    .scene_definition{
+        --spot-x: 64%;
+        --spot-y: 82%;
+        --spot-radius: 23cqw;
+    }
+    .definition_artwork{
+        background-size: cover;
+        background-position: center;
+    }
+    .definition_artwork::before{
+        top: 69%;
+        right: 4%;
+        width: 60%;
+    }
+    .definition_heading{
+        top: 12%;
+        left: 50%;
+        width: 88%;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .definition_title{
+        font-size: 10.5cqw;
+        line-height: 0.95;
+        letter-spacing: -0.045em;
+    }
+    .definition_note{
+        top: 92%;
+        left: 56%;
+        width: 38cqw;
+    }
+    .definition_copy{
+        top: 35%;
+        left: 50%;
+        gap: 7cqw;
+        width: 78%;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .definition_text{
+        font-size: 5.2cqw;
+        line-height: 1.55;
+        letter-spacing: -0.05em;
+    }
+    .scene_theory{
+        --spot-x: 39%;
+        --spot-y: 29%;
+        --spot-radius: 18cqw;
+    }
+    .theory_artwork::before {
+    top: 23%;
+    left: 15%;
+    right: auto;
+    width: 48%;
+    }
+    .theory_heading{
+        top: 11%;
+        left: 50%;
+        width: 88%;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .theory_title{
+        font-size: 10.5cqw;
+        line-height: 0.95;
+        letter-spacing: -0.045em;
+    }
+    .theory_note{
+        top: 90%;
+        left: 68%;
+        width: 28cqw;
+    }
+    .theory_description{
+        top: 42%;
+        left: 50%;
+        width: 78%;
+        font-size: 5.2cqw;
+        line-height: 1.55;
+        letter-spacing: -0.05em;
+        transform: translateX(-50%);
+    }
+    .theory_compare{
+        top: 57%;
+        left: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 4.5cqw;
+        width: 86%;
+        transform: translateX(-50%);
+    }
+    .theory_item{
+        gap: 2.5cqw;
+    }
+    .theory_item_title{
+        font-size: 6.5cqw;
+        font-weight: 700;
+    }
+    .theory_item_text{
+        font-size: 4.5cqw;
+        line-height: 1.45;
+    }
+    .theory_divider{
+        width: 36%;
+        height: 1px;
+        margin: 0 auto;
+    }
+    .theory_conclusion{
+        bottom: 7%;
+        width: 88%;
+        font-size: 5.7cqw;
+        line-height: 1.5;
+    }
+    .scene_dano{
+        --spot-x: 36%;
+        --spot-y: 37%;
+        --spot-radius:25cqw;
+    }
+    .dano_artwork{
+        background-size: cover;
+        background-position: center;
+    }
+    .dano_heading{
+        top: 11%;
+        left: 50%;
+        width: 88%;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .dano_title{
+        font-size: 10.5cqw;
+        line-height: 0.95;
+        letter-spacing: -0.045em;
+    }
+    .dano_note{
+        top: 88%;
+        left: 56%;
+        width: 38cqw;
+    }
+    .dano_copy{
+        top: 53%;
+        left: 50%;
+        gap: 6.5cqw;
+        width: 82%;
+        align-items: center;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .dano_text{
+        font-size: 5.2cqw;
+        line-height: 1.55;
+        letter-spacing: -0.05em;
+    }
+    .dano_conclusion{
+        margin-top: 2cqw;
+        font-size: 6cqw;
+        font-weight: 600;
+        line-height: 1.55;
+        letter-spacing: -0.05em;
+    }
+    .scene_night{
+        background-color: var(--background-color);
+    }
+    .night_background{
+        background-size: 
+            100% 100%,
+            100% 100%,
+            auto 100%;
+        background-position: 
+            center,
+            center,
+            62% center;
+    }
+    .night_heading{
+        top: 11%;
+        left: 50%;
+        width: 88%;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .night_title{
+        font-size: 10.5cqw;
+        line-height: 0.95;
+        letter-spacing: -0.045em;
+    }
+    .night_note{
+        top: 90%;
+        left: 57%;
+        width: 38cqw;
+    }
+    .night_copy{
+        top: 40%;
+        left: 50%;
+        gap: 14cqw;
+        width: 82%;
+        align-items: center;
+        text-align: center;
+        transform: translateX(-50%);
+    }
+    .night_text{
+        font-size: 5.2cqw;
+        line-height: 1.65;
+        letter-spacing: -0.05em;
+    }
+    .scene_question{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--background-color);
+    }
+    .question_text{
+        width: 76%;
+        margin: 0;
+        font-size: 7.2cqw;
+        line-height: 1.55;
+        letter-spacing: -0.055em;
+        text-align: center;
+        word-break: keep-all;
+    }
+    .archive_heading{
+        top: 9%;
+        left: 50%;
+        width: 88%;
+        text-align: left;
+        transform: translateX(-50%);
+    }
+    .archive_title{
+        font-size: 17cqw;
+        line-height: 0.9;
+        letter-spacing: -0.045em;
+    }
+    .archive_subtitle{
+        margin-top: 2cqw;
+        font-size: 4.7cqw;
+    }
+    .archive_note{
+        top: 17%;
+        left: 53%;
+        width: 42cqw;
+    }
+    .archive_list{
+        top: 29%;
+        left: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 5cqw;
+        width: 74%;
+        transform: translateX(-50%);
+    }
+    .archive_item{
+        gap: 2cqw;
+    }
+    .archive_item img{
+        width: 100%;
+        height: 26cqw;
+        opacity: 0.8;
+    }
+    .archive_item_label{
+        font-size: 3.2cqw;
+        line-height: 1.2;
+    }
+    .archive_item:hover img,
+    .archive_item:focus-visible img{
+        transform: none;
+    }
+    .archive_item:focus-visible{
+        outline-offset: 1.5cqw;
+    }
+    .archive_detail{
+        padding: 5cqw;
+    }
+    .archive_detail_image{
+        max-width: 100%;
+        max-height: 86%;
+    }
+    .archive_close{
+        top: 3%;
+        right: 5%;
+        padding: 2cqw 3cqw;
+        font-size: 3cqw;
+    }
+    .scene_intro.is_second .intro_text_first,
+    .scene_intro.is_second .intro_guide_first{
+        opacity: 0;
+        transform: translateX(-50%) translateY(-4cqw);
+    }
+    .scene_intro.is_second .intro_text_second,
+    .scene_intro.is_second .intro_guide_second{
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+    .definition_title,
+.theory_title,
+.dano_title,
+.night_title {
+    line-height: 1.25;
+}
+}
