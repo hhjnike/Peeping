@@ -3,11 +3,22 @@ const storyFrame = document.querySelector(".story_frame");
 const introScene = document.querySelector(".scene_intro");
 const scenes = document.querySelectorAll(".scene");
 
+const isMobile = window.matchMedia(
+    "(max-width: 767px)"
+).matches;
+
+const theoryScence = document.querySelector(
+    ".scene_theory"
+);
+
 const storySteps = [
     document.querySelector(".scene_intro"),
     document.querySelector(".scene_intro"),
     document.querySelector(".scene_definition"),
-    document.querySelector(".scene_theory"),
+
+    theoryScene,
+    ...(isMobile ? [theoryScene] : []),
+
     document.querySelector(".scene_dano"),
     document.querySelector(".scene_night"),
     document.querySelector(".scene_question"),
