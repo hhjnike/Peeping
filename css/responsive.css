@@ -1,5 +1,8 @@
 @charset "utf-8";
 @media screen and (max-width: 767px){
+    .stoey{
+        height: 1000vh;
+    }
     .story_frame{
         width: min(
             100vw,
