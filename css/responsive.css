@@ -95,9 +95,10 @@
         letter-spacing: -0.045em;
     }
     .definition_note{
-        top: 92%;
-        left: 56%;
-        width: 38cqw;
+        top: 91%;
+        left: auto;
+        right: 2%;
+        font-size: 5.5cqw;
     }
     .definition_copy{
         top: 35%;
@@ -136,9 +137,10 @@
         letter-spacing: -0.045em;
     }
     .theory_note{
-        top: 90%;
-        left: 68%;
-        width: 28cqw;
+        top: 91%;
+        left: auto;
+        right: 2%;
+        font-size: 5.5cqw;
     }
     .theory_description{
         top: 42%;
@@ -202,9 +204,10 @@
         letter-spacing: -0.045em;
     }
     .dano_note{
-        top: 88%;
-        left: 56%;
-        width: 38cqw;
+        top: 91%;
+        left: auto;
+        right: 2%;
+        font-size: 5cqw;
     }
     .dano_copy{
         top: 53%;
@@ -253,9 +256,10 @@
         letter-spacing: -0.045em;
     }
     .night_note{
-        top: 90%;
-        left: 57%;
-        width: 38cqw;
+        top: 91%;
+        left: auto;
+        right: 2%;
+        font-size: 5cqw;
     }
     .night_copy{
         top: 40%;
@@ -303,9 +307,10 @@
         font-size: 4.7cqw;
     }
     .archive_note{
-        top: 17%;
-        left: 53%;
-        width: 42cqw;
+        top: 38%;
+        left: auto;
+        right: 0;
+        font-size: 5.1cqw;
     }
     .archive_list{
         top: 29%;
