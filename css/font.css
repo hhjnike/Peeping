@@ -1,75 +1,32 @@
 @charset "utf-8";
 @font-face {
-    font-family: 'ElegantSerif';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2604-1@1.0/GraceSerif-Regular.woff2') format('woff2');
+    font-family: 'Stella';
+    src: url('./Stellar_Serif_OTF_Bold_Condensed.otf') format('opentype');
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'BusanDandi';
+    src: url('./부산단디명조L.otf') format('opentype');
+    font-weight: 300;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'BusanDandi';
+    src: url('./부산단디명조M.otf') format('opentype');
     font-weight: 500;
     font-display: swap;
 }
 @font-face {
-    font-family: 'ElegantSerif';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2604-1@1.0/GraceSerif-Bold.woff2') format('woff2');
+    font-family: 'BusanDandi';
+    src: url('./부산단디명조B.otf') format('opentype');
     font-weight: 700;
     font-display: swap;
 }
 @font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-ExtraLight.woff2);
-    font-weight: 200;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2);
-    font-weight: 300;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2);
+    font-family: 'Songle';
+    src: url('./GriunXHangeul_SongleSongeulHeullim-Rg.ttf') format('truetype');
     font-weight: 400;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2);
-    font-weight: 400;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2);
-    font-weight: 400;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2);
-    font-weight: 400;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-ExtraLight.woff2);
-    font-weight: 400;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2);
-    font-weight: 600;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'MaruBuri';
-    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2);
-    font-weight: 700;
-    font-display: swap;
-}
-@font-face {
-    font-family: 'HsBombaram21';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/HSBombaram21-Regular.woff2') format('woff2');
-    font-weight: normal;
     font-display: swap;
 }
 @font-face {
