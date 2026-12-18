@@ -20,7 +20,8 @@ body{
     overflow-x: hidden;
     background-color: var(--background-color);
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
+    font-family: "BusanDandi",serif;
+    font-weight: 500;
 }
 button{
     padding: 0;
@@ -130,9 +131,10 @@ img{
     left: 7.8%;
     margin: 0;
     color: var(--text-color);
-    font-family: "HsBombaram21",serif;
-    font-size: 9.4cqw;
+    font-family: "Stella",serif;
+    font-size: 9.8cqw;
     line-height: 0.9;
+    font-weight: 700;
 }
 .intro_text{
     position: absolute;
@@ -140,9 +142,9 @@ img{
     left: 7.8%;
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
-    font-size: 3.15cqw;
-    font-weight: 600;
+    font-family: "BusanDandi",serif;
+    font-size: 3.85cqw;
+    font-weight: 500;
     line-height: 1.45;
     letter-spacing: -0.055em;
     word-break: keep-all;
@@ -163,7 +165,7 @@ img{
     margin: 0;
     color: rgba(250, 250, 250, 0.55);
     font-family: "Paperozi",sans-serif;
-    font-size: 1.25cqw;
+    font-size: 2.35cqw;
     font-weight: 600;
     line-height: 1;
     letter-spacing: 0.04em;
@@ -230,20 +232,35 @@ img{
 .definition_title{
     margin: 0;
     color: var(--text-color);
-    font-family: "ElegantSerif",serif;
-    font-size: 5.5cqw;
+    font-family: "Stella",serif;
+    font-size: 7.8cqw;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.08;
     letter-spacing: -0.045em;
     word-break: keep-all;
 }
-.definition_note{
+/* Handwritten annotations are text, not PNG images. */
+.scene_note{
     position: absolute;
-    top: 57%;
-    left: 53%;
-    width: 23cqw;
-    height: auto;
-    opacity: 0.7;
+    z-index: 3;
+    display: inline-block;
+    width: max-content;
+    margin: 0;
+    color: var(--text-color);
+    font-family: "Songle",cursive;
+    font-weight: 400;
+    line-height: 1;
+    opacity: 0.6;
+    white-space: nowrap;
+    transform: rotate(-12deg);
+    transform-origin: left center;
+    pointer-events: none;
+}
+
+.definition_note{
+    top: 47%;
+    left: 19.5cqw;
+    font-size: 2.3cqw;
 }
 .definition_copy{
     position: absolute;
@@ -257,9 +274,9 @@ img{
 .definition_text{
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
-    font-size: 2.05cqw;
-    font-weight: 400;
+    font-family: "BusanDandi",serif;
+    font-size: 2.1cqw;
+    font-weight: 700;
     line-height: 1.5;
     letter-spacing: -0.045em;
     word-break: keep-all;
@@ -308,20 +325,17 @@ img{
 .theory_title{
     margin: 0;
     color: var(--text-color);
-    font-family: "ElegantSerif",serif;
-    font-size: 5.5cqw;
+    font-family: "Stella",serif;
+    font-size: 7.8cqw;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.08;
     letter-spacing: -0.045em;
     word-break: keep-all;
 }
 .theory_note{
-    position: absolute;
-    top: 57%;
-    left: 52%;
-    width: 21cqw;
-    height: auto;
-    opacity: 0.7;
+    top: 47%;
+    left: 22.4cqw;
+    font-size: 2.9cqw;
 }
 .theory_description{
     position: absolute;
@@ -331,9 +345,9 @@ img{
     margin: 0;
     transform: translateX(-50%);
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
+    font-family: "BusanDandi",serif;
     font-size: 2.15cqw;
-    font-weight: 400;
+    font-weight: 500;
     line-height: 1.5;
     letter-spacing: -0.045em;
     text-align: center;
@@ -361,16 +375,16 @@ img{
     color: var(--text-color);
     font-family: "Paperozi",sans-serif;
     font-size: 2.6cqw;
-    font-weight: 700;
+    font-weight: 900;
     line-height: 1;
     letter-spacing: 0.01em;
 }
 .theory_item_text{
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
+    font-family: "BusanDandi",serif;
     font-size: 2cqw;
-    font-weight: 400;
+    font-weight: 500;
     line-height: 1.45;
     letter-spacing: -0.045em;
     word-break: keep-all;
@@ -388,9 +402,9 @@ img{
     margin: 0;
     transform: translateX(-50%);
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
+    font-family: "BusanDandi",serif;
     font-size: 2.8cqw;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.4;
     letter-spacing: -0.045em;
     text-align: center;
@@ -440,21 +454,17 @@ img{
 .dano_title{
     margin: 0;
     color: var(--text-color);
-    font-family: "ElegantSerif",serif;
-    font-size: 5.5cqw;
+    font-family: "Stella",serif;
+    font-size: 7.8cqw;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.08;
     letter-spacing: -0.045em;
     word-break: keep-all;
 }
 .dano_note{
-    position: absolute;
-    top: 50%;
-    left: 38%;
-    z-index: 3;
-    width: 24cqw;
-    height: auto;
-    opacity: 0.7;
+    top: 42%;
+    left: 9.5cqw;
+    font-size: 2.9cqw;
 }
 .dano_copy{
     position: absolute;
@@ -468,9 +478,9 @@ img{
 .dano_text{
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
-    font-size: 2.05cqw;
-    font-weight: 400;
+    font-family: "BusanDandi",serif;
+    font-size: 2.1cqw;
+    font-weight: 300;
     line-height: 1.5;
     letter-spacing: -0.045em;
     word-break: keep-all;
@@ -478,9 +488,9 @@ img{
 .dano_conclusion{
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
-    font-size: 2.05cqw;
-    font-weight: 600;
+    font-family: "BusanDandi",serif;
+    font-size: 2.8cqw;
+    font-weight: 700;
     line-height: 1.5;
     letter-spacing: -0.045em;
     word-break: keep-all;
@@ -525,20 +535,17 @@ img{
 .night_title{
     margin: 0;
     color: var(--text-color);
-    font-family: "ElegantSerif",serif;
-    font-size: 5.3cqw;
+    font-family: "Stella",serif;
+    font-size: 7.8cqw;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.08;
     letter-spacing: -0.045em;
     word-break: keep-all;
 }
 .night_note{
-    position: absolute;
-    top: 42%;
-    left: 43%;
-    width: 27cqw;
-    height: auto;
-    opacity: 0.7;
+    top: 44%;
+    left: 5.5cqw;
+    font-size: 2.9cqw;
 }
 .night_copy{
     position: absolute;
@@ -552,9 +559,9 @@ img{
 .night_text{
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
-    font-size: 2.05cqw;
-    font-weight: 400;
+    font-family: "BusanDandi",serif;
+    font-size: 2.1cqw;
+    font-weight: 500;
     line-height: 1.5;
     letter-spacing: -0.045em;
     word-break: keep-all;
@@ -569,9 +576,9 @@ img{
     width: 78%;
     margin: 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
+    font-family: "BusanDandi",serif;
     font-size: 3.4cqw;
-    font-weight: 400;
+    font-weight: 700;
     line-height: 1.55;
     letter-spacing: -0.05em;
     text-align: center;
@@ -592,28 +599,25 @@ img{
 .archive_title{
     margin: 0;
     color: var(--text-color);
-    font-family: "HsBombaram21",serif;
-    font-size: 8.7cqw;
+    font-family: "Stella",serif;
+    font-size: 6.9cqw;
     line-height: 0.9;
     letter-spacing: 0.02em;
+    font-weight: 700;
 }
 .archive_subtitle{
     margin: 0.3cqw 0 0;
     color: var(--text-color);
-    font-family: "MaruBuri",serif;
+    font-family: "Paperozi",sans-serif;
     font-size: 1.8cqw;
-    font-weight: 400;
+    font-weight: 600;
     line-height: 1.4;
     letter-spacing: -0.045em;
 }
 .archive_note{
-    position: absolute;
-    top: 6.5cqw;
-    left: 13cqw;
-    width: 28cqw;
-    height: auto;
-    opacity: 0.7;
-    transform:  translateY(-8cqw);
+    top: 60%;
+    left: 14cqw;
+    font-size: 3.05cqw;
 }
 .archive_list{
     position: absolute;
